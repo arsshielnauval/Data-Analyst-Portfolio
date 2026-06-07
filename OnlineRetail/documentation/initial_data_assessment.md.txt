@@ -1,0 +1,74 @@
+# Initial Data Assessment
+
+## Gambaran Dataset
+
+* Nama Dataset: Online Retail
+* Sumber: Kaggle
+* Format File: CSV
+* Jumlah Baris: 541.909
+* Jumlah Kolom: 8
+
+## Data Dictionary
+
+| Kolom       | Deskripsi                   |
+| ----------- | --------------------------- |
+| InvoiceNo   | Nomor invoice/transaksi     |
+| StockCode   | Kode produk                 |
+| Description | Nama atau deskripsi produk  |
+| Quantity    | Jumlah produk yang dibeli   |
+| InvoiceDate | Tanggal dan waktu transaksi |
+| UnitPrice   | Harga per unit produk       |
+| CustomerID  | ID pelanggan                |
+| Country     | Negara pelanggan            |
+
+## Missing Values
+
+| Kolom       | Jumlah Missing Value |
+| ----------- | -------------------: |
+| Description |                1.454 |
+| CustomerID  |              135.080 |
+
+### Hasil Pengamatan
+
+* Terdapat missing value pada kolom Description sebanyak 1.454 data.
+* Terdapat missing value pada kolom CustomerID sebanyak 135.080 data.
+* Missing value pada CustomerID cukup signifikan dan perlu dianalisis lebih lanjut pada tahap pembersihan data.
+
+## Permasalahan Kualitas Data
+
+| Permasalahan                                     | Jumlah |
+| ------------------------------------------------ | -----: |
+| Quantity Negatif                                 | 10.624 |
+| UnitPrice Negatif                                |      0 |
+| Transaksi Dibatalkan (InvoiceNo diawali huruf C) |  9.288 |
+
+### Hasil Pengamatan
+
+* Ditemukan nilai Quantity negatif yang kemungkinan menunjukkan transaksi retur atau pembatalan.
+* Tidak ditemukan nilai UnitPrice negatif.
+* Ditemukan transaksi yang dibatalkan dengan ciri InvoiceNo diawali huruf "C".
+
+## Informasi Negara
+
+* Jumlah negara unik: 38 negara.
+
+### Hasil Pengamatan
+
+* Dataset mencakup transaksi dari berbagai negara sehingga memungkinkan analisis penjualan berdasarkan wilayah atau negara.
+
+## Rentang Waktu Data
+
+* Transaksi paling awal: 01/12/2010 08:26
+* Transaksi paling akhir: 10/12/2011 17:19
+
+### Hasil Pengamatan
+
+* Dataset mencakup transaksi selama kurang lebih satu tahun.
+
+## Temuan Awal
+
+* Dataset memiliki lebih dari 500 ribu data transaksi.
+* Sekitar 25% data tidak memiliki CustomerID.
+* Terdapat transaksi retur atau pembatalan yang ditandai dengan Quantity negatif dan InvoiceNo yang diawali huruf C.
+* Dataset mencakup transaksi internasional dari 38 negara.
+* Dataset berpotensi digunakan untuk analisis pendapatan (revenue), produk terlaris, pelanggan terbaik, tren penjualan, dan performa penjualan per negara.

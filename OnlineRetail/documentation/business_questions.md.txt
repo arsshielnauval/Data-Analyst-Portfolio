@@ -1,0 +1,47 @@
+# Business Questions
+
+## Latar Belakang
+
+Perusahaan retail online ingin memahami performa penjualan, perilaku pelanggan, dan produk yang paling berkontribusi terhadap pendapatan. Analisis ini dilakukan untuk menghasilkan insight yang dapat membantu pengambilan keputusan bisnis.
+
+## Pertanyaan Bisnis
+
+### Analisis Pendapatan (Revenue Analysis)
+
+1. Berapa total pendapatan (revenue) yang dihasilkan selama periode transaksi?
+
+2. Negara mana yang menghasilkan pendapatan terbesar?
+
+3. Berapa kontribusi masing-masing negara terhadap total pendapatan?
+
+### Analisis Produk (Product Analysis)
+
+4. Produk apa yang paling sering terjual?
+
+5. Produk apa yang menghasilkan pendapatan terbesar?
+
+6. Siapa 10 produk dengan performa penjualan terbaik?
+
+### Analisis Pelanggan (Customer Analysis)
+
+7. Siapa pelanggan dengan total pembelian terbesar?
+
+8. Siapa pelanggan yang paling sering melakukan transaksi?
+
+9. Berapa rata-rata nilai transaksi pelanggan?
+
+### Analisis Waktu (Time Analysis)
+
+10. Bagaimana tren penjualan setiap bulan?
+
+11. Bulan apa yang memiliki pendapatan tertinggi?
+
+12. Bulan apa yang memiliki jumlah transaksi terbanyak?
+
+## Tujuan Analisis
+
+* Mengidentifikasi sumber pendapatan terbesar.
+* Mengetahui produk yang paling diminati pelanggan.
+* Mengidentifikasi pelanggan bernilai tinggi.
+* Mengetahui pola penjualan berdasarkan waktu.
+* Memberikan insight yang dapat mendukung pengambilan keputusan bisnis.

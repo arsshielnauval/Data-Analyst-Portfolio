@@ -1,0 +1,51 @@
+# Analysis Results
+
+## Dataset Overview
+
+Jumlah Data Awal : 541.909 baris
+
+Jumlah Data Setelah Cleaning : 406.829 baris
+
+Data Terhapus : 135.080 baris
+
+## Missing Values
+
+| Kolom | Missing Value |
+|----------|----------:|
+| Description | 1.454 |
+| CustomerID | 135.080 |
+
+## Duplicate Data
+
+Jumlah data duplikat: 5.268 baris
+
+## Revenue Analysis
+
+Total Revenue:
+8.278.519,42
+
+## Top 10 Countries by Revenue
+
+1. United Kingdom - 6.747.156,15
+2. Netherlands - 284.661,54
+3. EIRE - 250.001,78
+4. Germany - 221.509,47
+5. France - 196.626,05
+6. Australia - 137.009,77
+7. Switzerland - 55.739,40
+8. Spain - 54.756,03
+9. Belgium - 40.910,96
+10. Sweden - 36.585,41
+
+## Top 10 Products by Quantity Sold
+
+1. WORLD WAR 2 GLIDERS ASSTD DESIGNS - 53.119
+2. JUMBO BAG RED RETROSPOT - 44.963
+3. ASSORTED COLOUR BIRD ORNAMENT - 35.215
+4. WHITE HANGING HEART T-LIGHT HOLDER - 34.128
+5. PACK OF 72 RETROSPOT CAKE CASES - 33.386
+6. POPCORN HOLDER - 30.492
+7. RABBIT NIGHT LIGHT - 27.045
+8. MINI PAINT SET VINTAGE - 25.880
+9. PACK OF 12 LONDON TISSUES - 25.305
+10. PACK OF 60 PINK PAISLEY CAKE CASES - 24.129

@@ -1,0 +1,27 @@
+# Data Cleaning Plan
+
+## Missing Values
+
+* Memeriksa missing value pada kolom Description.
+* Memeriksa missing value pada kolom CustomerID.
+* Menentukan apakah data dengan missing value perlu dihapus atau dipertahankan.
+
+## Transaksi Pembatalan
+
+* Mengidentifikasi transaksi dengan InvoiceNo yang diawali huruf "C".
+* Menentukan apakah transaksi pembatalan akan dikeluarkan dari analisis revenue.
+
+## Nilai Negatif
+
+* Memeriksa hubungan antara Quantity negatif dan transaksi pembatalan.
+* Menentukan perlakuan terhadap data retur atau pembatalan.
+
+## Duplikasi Data
+
+* Memeriksa apakah terdapat data duplikat.
+* Menghapus data duplikat jika diperlukan.
+
+## Persiapan Data
+
+* Menyiapkan dataset yang siap digunakan untuk analisis SQL.
+* Mendokumentasikan seluruh proses pembersihan data.

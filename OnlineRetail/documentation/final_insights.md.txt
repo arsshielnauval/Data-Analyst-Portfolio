@@ -1,0 +1,25 @@
+# Final Insights
+
+## Key Findings
+
+1. Total revenue yang dihasilkan mencapai 8,28 juta.
+
+2. United Kingdom mendominasi penjualan dengan revenue sebesar 6,75 juta atau lebih dari 81% total revenue.
+
+3. Negara dengan kontribusi revenue terbesar setelah United Kingdom adalah Netherlands, EIRE, Germany, dan France.
+
+4. Produk terlaris adalah WORLD WAR 2 GLIDERS ASSTD DESIGNS dengan total penjualan 53.119 unit.
+
+5. Beberapa produk dalam kategori gift dan household mendominasi daftar produk terlaris.
+
+## Business Recommendations
+
+1. Pertahankan fokus pemasaran pada pasar United Kingdom karena menjadi kontributor utama pendapatan.
+
+2. Tingkatkan strategi ekspansi pada negara dengan performa tinggi seperti Netherlands, Germany, dan France.
+
+3. Pastikan ketersediaan stok produk-produk terlaris untuk menghindari kehilangan potensi penjualan.
+
+4. Lakukan analisis lebih lanjut terhadap pelanggan dengan nilai transaksi tertinggi untuk mendukung program loyalitas pelanggan.
+
+5. Identifikasi pola pembelian musiman untuk mendukung strategi promosi dan pengelolaan inventori.
